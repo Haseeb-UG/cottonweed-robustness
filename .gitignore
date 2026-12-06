@@ -1,0 +1,22 @@
+# data and models are not stored in the repo
+data/
+runs/
+*.pt
+*.pth
+*.onnx
+*.zip
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+wandb/
+kaggle.json
+.env
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
