@@ -61,7 +61,7 @@ results/
   data_splits/             exact image lists of every split
   phase1/                  reproduction results
   phase2/                  robustness results (raw and summary)
-paper/                     LaTeX source and PDF
+paper/                     paper PDF, LaTeX tables and figures
 ```
 
 ## Reproducing
