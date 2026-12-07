@@ -293,7 +293,7 @@ Training corruptions & Clean & Blur & Light & Low-res & Noise \\
 We reproduced the YOLOv5 results of the YOLOWeeds benchmark and showed that these detectors, accurate on clean photos, lose \dropStdMin--\dropStdMax\% of their accuracy under simulated robot-camera conditions, with severe motion blur breaking every model. Replacing half of the training images with corrupted copies raised mean accuracy under corruption by \gainMin--\gainMax{} points while changing clean accuracy by at most 1.3 points, made a 1.8-million-parameter YOLOv5n more robust than much larger standard models, and carried over to unseen sensor noise for the YOLOv5 models but hardly for YOLO11s. Because the robustness is specific to the corruptions seen in training, augmentation should be designed around the camera a weeding robot will actually use. Future work should test these models on real robot imagery and on other crops.
 
 \section*{Code and Data Availability}
-CottonWeedDet12 is available at \url{https://zenodo.org/records/7535814}. Our code (data preparation, corruption benchmark, training scripts and evaluation), the exact split lists and the raw results of all 364 evaluations are available at \url{https://github.com/Haseeb-UG/cottonweed-robustness}.
+CottonWeedDet12 is available at \url{https://zenodo.org/records/7535814}. Our code (data preparation, corruption benchmark, training scripts and evaluation) and all result tables are included in the submitted package, with a README describing every step.
 
 \balance
 \begin{thebibliography}{99}
